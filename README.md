@@ -41,8 +41,10 @@ https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/sta
 使用方法：
 
 1. 在 Safari 中打开一键安装地址；也可以在 Stash 的“覆写”页面通过 URL 添加 Raw 地址。
-2. 启用后会添加 ChatGPT Web、ChatGPT App、YouTube 和 Netflix 检测面板。
+2. 启用后会添加 ChatGPT Web、ChatGPT App、YouTube、Netflix、Gemini、Claude 和 Grok 检测面板。
 3. 该覆写只添加面板，不修改代理节点或分流规则，可与 Tailscale 覆写同时启用。
+
+Gemini、Claude 和 Grok 项目检测官网连通性及 HTTP 状态，不代表账号登录、订阅或所有模型一定可用。
 
 上游来源：[StashNetworks/misc](https://github.com/StashNetworks/misc/blob/master/collapsed-tiles/collapsed-tiles-example.stoverride)。
 
