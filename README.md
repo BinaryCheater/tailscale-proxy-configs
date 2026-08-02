@@ -11,6 +11,24 @@
 
 仓库不保存 Tailscale `auth-key`、机场订阅地址或其他密钥。
 
+## 直接导入地址
+
+### iOS / iPadOS：Stash
+
+```text
+https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/stash-tailscale.stoverride
+```
+
+[点此一键安装到 Stash](https://link.stash.ws/install-override/raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/stash-tailscale.stoverride)
+
+### Android：ClashMi
+
+```text
+https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/android/clashmi-tailscale-override.js
+```
+
+在 ClashMi 中通过 URL 添加，并将类型设为 `js`、追加覆写设为`内置-覆写`。
+
 ## iOS / iPadOS：Stash
 
 覆写文件：[`ios/stash-tailscale.stoverride`](ios/stash-tailscale.stoverride)
@@ -69,4 +87,3 @@ Android 同一时间通常只能运行一个 VPN，不要同时启用官方 Tail
 - 不要提交 `auth-key`、机场订阅 URL、Token 或密码。
 - 如果曾误提交密钥，仅删除文件不够；需要立即撤销密钥，并清理 Git 历史。
 - Tailnet ACL 仍然决定设备之间最终是否允许通信。
-
