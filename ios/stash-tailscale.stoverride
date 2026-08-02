@@ -1,0 +1,20 @@
+name: Tailscale 私有网络
+desc: 使用 Stash 内置 Tailscale 访问 Tailnet、Mac、NAS 和已发布的私有子网
+
+proxies:
+  - name: Tailscale
+    type: tailscale
+    hostname: stash-ipad
+
+proxy-groups:
+  - name: Tailscale访问
+    type: select
+    proxies:
+      - Tailscale
+      - DIRECT
+
+rules:
+  - DOMAIN-SUFFIX,tailbec438.ts.net,Tailscale访问
+  - IP-CIDR,100.64.0.0/10,Tailscale访问,no-resolve
+  - IP-CIDR6,fd7a:115c:a1e0::/48,Tailscale访问,no-resolve
+
