@@ -1,25 +1,25 @@
-# Based on: https://github.com/StashNetworks/misc/blob/master/collapsed-tiles/collapsed-tiles-example.stoverride
-name: Stash 折叠检测面板
+# Based on upstream commit: https://github.com/StashNetworks/misc/commit/badaceebc553bcfe07fb17e33dff466c6f94ffd4
+name: Stash 完整服务检测面板
 
 tiles:
   - name: ChatGPT-Web-Check
     title: ChatGPT Web
-    icon: https://fastly.jsdelivr.net/gh/StashNetworks/misc@main/collapsed-tiles/img/chatgpt.png
+    icon: network
     collapsed: true
     url: https://chatgpt.com
   - name: ChatGPT-App-Check
     title: ChatGPT App
-    icon: https://fastly.jsdelivr.net/gh/StashNetworks/misc@main/collapsed-tiles/img/chatgpt.png
+    icon: network
     collapsed: true
     url: https://chatgpt.com
   - name: YouTube-Check
     title: YouTube
-    icon: https://fastly.jsdelivr.net/gh/StashNetworks/misc@main/collapsed-tiles/img/youtube.png
+    icon: network
     collapsed: true
     url: https://www.youtube.com
   - name: Netflix-Check
     title: Netflix
-    icon: https://fastly.jsdelivr.net/gh/StashNetworks/misc@main/collapsed-tiles/img/netflix.png
+    icon: network
     collapsed: true
     url: https://www.netflix.com
   - name: Gemini-Check
@@ -40,13 +40,13 @@ tiles:
 
 script-providers:
   ChatGPT-Web-Check:
-    url: https://fastly.jsdelivr.net/gh/StashNetworks/misc@main/collapsed-tiles/script/chatgpt-web.js
+    url: https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/collapsed-tiles/script/chatgpt-web.js
   ChatGPT-App-Check:
-    url: https://fastly.jsdelivr.net/gh/StashNetworks/misc@main/collapsed-tiles/script/chatgpt-app.js
+    url: https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/collapsed-tiles/script/chatgpt-app.js
   YouTube-Check:
-    url: https://fastly.jsdelivr.net/gh/StashNetworks/misc@main/collapsed-tiles/script/youtube.js
+    url: https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/collapsed-tiles/script/youtube.js
   Netflix-Check:
-    url: https://fastly.jsdelivr.net/gh/StashNetworks/misc@main/collapsed-tiles/script/netflix.js
+    url: https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/collapsed-tiles/script/netflix.js
   Gemini-Check:
     url: https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/collapsed-tiles/script/gemini.js
   Claude-Check:

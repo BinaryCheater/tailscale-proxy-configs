@@ -24,13 +24,9 @@ https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/sta
 2. 在代理列表中找到 `Tailscale`，进入“Tailscale 认证”并完成登录。
 3. 重新连接 Stash 后，即可通过设备的 Tailscale IP 或 MagicDNS 域名访问。
 
-### Stash：折叠检测面板
+### Stash：完整服务检测面板
 
-Stash 一键安装地址：
-
-```text
-https://link.stash.ws/install-override/raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/stash-collapsed-tiles.stoverride
-```
+[点此一键导入 Stash 完整服务检测面板](https://link.stash.ws/install-override/raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/stash-collapsed-tiles.stoverride)
 
 Stash Raw 覆写地址：
 
@@ -46,7 +42,7 @@ https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/sta
 
 Gemini、Claude 和 Grok 项目检测官网连通性及 HTTP 状态，不代表账号登录、订阅或所有模型一定可用。
 
-上游来源：[StashNetworks/misc](https://github.com/StashNetworks/misc/blob/master/collapsed-tiles/collapsed-tiles-example.stoverride)。
+全部 7 个检测脚本均由本仓库托管，运行时不再依赖上游 jsDelivr。基础版本来自 [StashNetworks/misc](https://github.com/StashNetworks/misc/commit/badaceebc553bcfe07fb17e33dff466c6f94ffd4)。
 
 ## Android：ClashMi
 
