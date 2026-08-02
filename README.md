@@ -4,6 +4,8 @@
 
 ## iOS / iPadOS：Stash
 
+### Stash：Tailscale 私有网络
+
 Stash 一键安装地址：
 
 ```text
@@ -21,6 +23,28 @@ https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/sta
 1. 在 Safari 中打开一键安装地址；也可以在 Stash 的“覆写”页面通过 URL 添加 Raw 地址。
 2. 在代理列表中找到 `Tailscale`，进入“Tailscale 认证”并完成登录。
 3. 重新连接 Stash 后，即可通过设备的 Tailscale IP 或 MagicDNS 域名访问。
+
+### Stash：折叠检测面板
+
+Stash 一键安装地址：
+
+```text
+https://link.stash.ws/install-override/raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/stash-collapsed-tiles.stoverride
+```
+
+Stash Raw 覆写地址：
+
+```text
+https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/stash-collapsed-tiles.stoverride
+```
+
+使用方法：
+
+1. 在 Safari 中打开一键安装地址；也可以在 Stash 的“覆写”页面通过 URL 添加 Raw 地址。
+2. 启用后会添加 ChatGPT Web、ChatGPT App、YouTube 和 Netflix 检测面板。
+3. 该覆写只添加面板，不修改代理节点或分流规则，可与 Tailscale 覆写同时启用。
+
+上游来源：[StashNetworks/misc](https://github.com/StashNetworks/misc/blob/master/collapsed-tiles/collapsed-tiles-example.stoverride)。
 
 ## Android：ClashMi
 
