@@ -9,13 +9,13 @@
 Stash 一键安装地址：
 
 ```text
-https://link.stash.ws/install-override/raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/stash-tailscale.stoverride
+https://link.stash.ws/install-override/raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/ios/stash-tailscale.stoverride
 ```
 
 Stash Raw 覆写地址：
 
 ```text
-https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/stash-tailscale.stoverride
+https://raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/ios/stash-tailscale.stoverride
 ```
 
 使用方法：
@@ -26,12 +26,12 @@ https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/sta
 
 ### Stash：完整服务检测面板
 
-[点此一键导入 Stash 完整服务检测面板](https://link.stash.ws/install-override/raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/stash-collapsed-tiles.stoverride)
+[点此一键导入 Stash 完整服务检测面板](https://link.stash.ws/install-override/raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/ios/stash-collapsed-tiles.stoverride)
 
 Stash Raw 覆写地址：
 
 ```text
-https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/stash-collapsed-tiles.stoverride
+https://raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/ios/stash-collapsed-tiles.stoverride
 ```
 
 使用方法：
@@ -49,7 +49,7 @@ Gemini、Claude 和 Grok 项目检测官网连通性及 HTTP 状态，不代表�
 覆写地址：
 
 ```text
-https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/android/clashmi-tailscale-override.js
+https://raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/android/clashmi-tailscale-override.js
 ```
 
 使用方法：

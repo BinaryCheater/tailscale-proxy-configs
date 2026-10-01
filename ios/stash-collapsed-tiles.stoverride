@@ -40,16 +40,16 @@ tiles:
 
 script-providers:
   ChatGPT-Web-Check:
-    url: https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/collapsed-tiles/script/chatgpt-web.js
+    url: https://raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/ios/collapsed-tiles/script/chatgpt-web.js
   ChatGPT-App-Check:
-    url: https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/collapsed-tiles/script/chatgpt-app.js
+    url: https://raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/ios/collapsed-tiles/script/chatgpt-app.js
   YouTube-Check:
-    url: https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/collapsed-tiles/script/youtube.js
+    url: https://raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/ios/collapsed-tiles/script/youtube.js
   Netflix-Check:
-    url: https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/collapsed-tiles/script/netflix.js
+    url: https://raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/ios/collapsed-tiles/script/netflix.js
   Gemini-Check:
-    url: https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/collapsed-tiles/script/gemini.js
+    url: https://raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/ios/collapsed-tiles/script/gemini.js
   Claude-Check:
-    url: https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/collapsed-tiles/script/claude.js
+    url: https://raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/ios/collapsed-tiles/script/claude.js
   Grok-Check:
-    url: https://raw.githubusercontent.com/yovinchen/tailscale-proxy-configs/main/ios/collapsed-tiles/script/grok.js
+    url: https://raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/ios/collapsed-tiles/script/grok.js
