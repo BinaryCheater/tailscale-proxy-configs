@@ -49,7 +49,7 @@ Gemini、Claude 和 Grok 项目检测官网连通性及 HTTP 状态，不代表�
 覆写地址：
 
 ```text
-https://raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/android/clashmi-tailscale-override.js
+https://raw.githubusercontent.com/BinaryCheater/tailscale-proxy-configs/main/android/clashmi-tailscale-override.js
 ```
 
 使用方法：
@@ -59,6 +59,10 @@ https://raw.githubusercontent.com/Owlbay/tailscale-proxy-configs/main/android/cl
 3. 开启 TUN 的“覆写”和“启用”，重新连接后完成 Tailscale 登录。
 
 Android 同一时间通常只能运行一个 VPN，请不要同时启用官方 Tailscale App 和 ClashMi。
+
+覆写会把当前订阅的 `MATCH` 出口用作 Tailscale 的 `dialer-proxy`，不会另建上游代理组。兜底出口是直连、未定义，或可能绕回 Tailscale 时，脚本保留 Mihomo 的默认拨号方式。如果需要在校园网使用，可把脚本开头的 `preferredUpstream` 设为当前订阅里能独立联网的节点或代理组。该组当前应选中可用的代理节点。
+
+覆写默认按 Tailscale 的 IPv4 和 IPv6 地址段分流。需要匹配本 tailnet 的 MagicDNS 域名时，可填写 `magicDnsSuffix`。公开覆写里不要填写 `auth-key`。
 
 ## 地址说明
 
